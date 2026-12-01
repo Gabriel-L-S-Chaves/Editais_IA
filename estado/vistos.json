@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-25T21:11:01.229559+00:00",
+  "atualizado_em": "2026-12-01T15:16:02.399321+00:00",
   "itens": {
     "01360dddb41aa5a0": {
       "categoria": "concurso",
@@ -896,6 +896,13 @@
       "titulo": "Processo Seletivo Bolsas",
       "url": "https://ppgd.unb.br/processo-seletivo/processo-seletivo-bolsa",
       "visto_em": "2026-08-26T12:21:24.598595+00:00"
+    },
+    "d7f7acde111eeb3b": {
+      "categoria": "concurso",
+      "fonte": "TJDFT - Portal",
+      "titulo": "TJDFT e Defensoria Pública assinam termo de cooperação para prevenir demandas repetitivas",
+      "url": "https://www.tjdft.jus.br/institucional/imprensa/noticias/2020/dezembro/tjdft-e-defensoria-publica-do-df-assinam-termo-de-cooperacao-em-evento-sobre-prevencao-e-tratamento-de-demandas-repetitivas",
+      "visto_em": "2026-12-01T15:16:02.398983+00:00"
     },
     "d870be53ccdafe4c": {
       "categoria": "concurso",
