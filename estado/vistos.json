@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T19:07:39.366263+00:00",
+  "atualizado_em": "2026-12-31T05:44:09.991814+00:00",
   "itens": {
     "01360dddb41aa5a0": {
       "categoria": "concurso",
@@ -169,6 +169,13 @@
       "url": "https://prpg.ufg.br/n/ppgeo-abre-vagas-para-mestrado-e-doutorado",
       "visto_em": "2026-10-14T21:20:55.471003+00:00"
     },
+    "248f7021f8284a07": {
+      "categoria": "concurso",
+      "fonte": "JC Concursos (feed)",
+      "titulo": "Concurso DPU: publicado edital para vagas de defensor",
+      "url": "https://jcconcursos.com.br/noticia/concursos/concurso-dpu-publicado-edital-para-vagas-de-defensor-publico-147393",
+      "visto_em": "2026-12-31T05:44:09.991550+00:00"
+    },
     "257fa10367561a7d": {
       "categoria": "mestrado",
       "fonte": "UFG - Pro-Reitoria de Pos-Graduacao (PRPG)",
@@ -294,6 +301,13 @@
       "titulo": "Concurso MP RJ: formada coordenação executiva para nova seleção de promotor",
       "url": "https://jcconcursos.com.br/noticia/concursos/concurso-mp-rj-formada-coordenacao-executiva-para-nova-selecao-de-promotor-146532",
       "visto_em": "2026-11-12T19:37:38.550872+00:00"
+    },
+    "35dbf1649f67a9db": {
+      "categoria": "concurso",
+      "fonte": "PCI Concursos - ultimas noticias",
+      "titulo": "AGU - DF abre concursos com 170 vagas para advogados e procuradores",
+      "url": "https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores",
+      "visto_em": "2026-12-31T05:44:09.991550+00:00"
     },
     "367bcff15f9db4d9": {
       "categoria": "concurso",
@@ -1043,6 +1057,13 @@
       "titulo": "Processo Seletivo de Bolsas 2026_2",
       "url": "https://ppgd.unb.br/processo-seletivo-de-bolsas-2026_2/",
       "visto_em": "2026-12-22T06:07:01.239770+00:00"
+    },
+    "c63ca5098aa561f3": {
+      "categoria": "concurso",
+      "fonte": "PCI Concursos - ultimas noticias",
+      "titulo": "Defensoria Pública da União - DF abre concurso com subsídio de R$ 28.955,25",
+      "url": "https://www.pciconcursos.com.br/noticias/defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955",
+      "visto_em": "2026-12-31T05:44:09.991550+00:00"
     },
     "c71848dd38770901": {
       "categoria": "concurso",
